@@ -9,7 +9,6 @@ import {
   Download,
   ExternalLink,
   Github,
-  GraduationCap,
   Layers3,
   Linkedin,
   Mail,
